@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rifqi Pratama - Owner Basgar Printing | Personal Profile & Production Hub</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Space Grotesk"', 'sans-serif'],
+                    },
+                    colors: {
+                        cmyk: {
+                            cyan: '#00f0ff',
+                            magenta: '#ff007f',
+                            yellow: '#ffdf00',
+                            dark: '#060913',
+                            card: '#0d1326',
+                            border: '#1b264f'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .text-gradient-cmyk {
+            background: linear-gradient(135deg, #00f0ff 0%, #ff007f 50%, #ffdf00 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glow-cyan:hover { box-shadow: 0 0 25px rgba(0, 240, 255, 0.25); border-color: #00f0ff; }
+        .glow-magenta:hover { box-shadow: 0 0 25px rgba(255, 0, 127, 0.25); border-color: #ff007f; }
+        .glow-yellow:hover { box-shadow: 0 0 25px rgba(255, 223, 0, 0.25); border-color: #ffdf00; }
+    </style>
+</head>
+<body class="bg-cmyk-dark text-slate-300 font-sans antialiased selection:bg-cmyk-cyan selection:text-cmyk-dark">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-cmyk-dark/85 backdrop-blur-xl border-b border-cmyk-border/40 py-4 px-6">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="#" class="font-display font-bold text-lg tracking-wider text-white flex items-center gap-2">
+                <span class="text-cmyk-cyan">BASGAR</span>PRINTING
+            </a>
+            <div class="hidden md:flex items-center gap-8 text-xs font-bold uppercase tracking-wider">
+                <a href="#about" class="hover:text-cmyk-cyan transition-colors">Owner Info</a>
+                <a href="#company" class="hover:text-cmyk-magenta transition-colors">Tentang Basgar</a>
+                <a href="#services" class="hover:text-cmyk-yellow transition-colors">Layanan Cetak</a>
+                <a href="#portfolio" class="hover:text-cmyk-magenta transition-colors">Portofolio</a>
+                <a href="#calculator" class="hover:text-cmyk-cyan transition-colors">Kalkulator Harga</a>
+            </div>
+            <a href="https://www.instagram.com/rifqipratama22/" target="_blank" class="flex items-center gap-2 bg-gradient-to-r from-cmyk-magenta to-purple-600 hover:brightness-110 text-white text-xs font-semibold px-4 py-2 rounded-xl transition-all shadow-lg shadow-cmyk-magenta/20">
+                <i class="fab fa-instagram text-base"></i> @rifqipratama22
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION: PROFILE & BUSINESS IDENTITY -->
+    <header id="about" class="relative min-h-screen flex flex-col justify-center pt-28 px-6 overflow-hidden max-w-6xl mx-auto">
+        <!-- Ambiance Glows -->
+        <div class="absolute top-[20%] right-[-10%] w-96 h-96 bg-cmyk-cyan/10 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute bottom-[10%] left-[-10%] w-96 h-96 bg-cmyk-magenta/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="grid md:grid-cols-12 gap-12 items-center z-10">
+            <!-- Left Grid: Text Content -->
+            <div class="md:col-span-7 space-y-6 text-center md:text-left">
+                <div class="inline-flex items-center gap-2 bg-cmyk-card border border-cmyk-border px-4 py-1.5 rounded-full text-xs font-bold text-cmyk-yellow uppercase tracking-widest">
+                    👑 FOUNDER & OWNER
+                </div>
+                <h1 class="font-display font-bold text-4xl sm:text-6xl text-white leading-none">
+                    Rifqi Pratama
+                </h1>
+                <p class="text-xl sm:text-2xl font-medium text-slate-400">
+                    Membangun Kreativitas Lewat <span class="text-cmyk-cyan font-semibold">Basgar Printing</span>
+                </p>
+                <p class="text-sm sm:text-base text-slate-400 leading-relaxed font-light max-w-xl">
+                    Halo! Saya adalah pendiri sekaligus pemilik dari Basgar Printing. Berbekal keahlian di bidang desain grafis dan manajemen produksi, saya memimpin tim untuk menghadirkan kualitas cetakan premium yang presisi, cepat, dan terpercaya untuk segala lini bisnis Anda.
+                </p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4 pt-2">
+                    <a href="#calculator" class="bg-gradient-to-r from-cmyk-cyan to-blue-500 text-cmyk-dark font-extrabold px-6 py-3.5 rounded-xl transition-all hover:opacity-90 shadow-lg shadow-cmyk-cyan/20 text-sm">
+                        <i class="fa-solid fa-calculator mr-1"></i> Hitung Estimasi Cetak
+                    </a>
+                    <a href="#company" class="bg-cmyk-card hover:bg-slate-800 border border-cmyk-border text-white font-semibold px-6 py-3.5 rounded-xl transition-all text-sm">
+                        Kenali Basgar Printing <i class="fa-solid fa-arrow-down text-cmyk-magenta ml-1"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Grid: Badge/Avatar Card (TAMBAH FOTO OWNER) -->
+            <div class="md:col-span-5 flex justify-center">
+                <div class="relative w-72 h-[340px] group">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-cmyk-cyan via-cmyk-magenta to-cmyk-yellow rounded-3xl opacity-60 blur-md group-hover:opacity-90 transition-opacity duration-500"></div>
+                    <div class="absolute inset-1.5 bg-cmyk-card rounded-2xl overflow-hidden border border-slate-800 flex flex-col justify-between p-5">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-bold text-slate-500 font-display tracking-widest">OFFICIAL CARD</span>
+                            <i class="fa-solid fa-fingerprint text-xl text-cmyk-cyan"></i>
+                        </div>
+                        
+                        <!-- Lingkar Foto Owner -->
+                        <div class="my-3 flex justify-center">
+                            <div class="w-24 h-24 rounded-full p-1 bg-gradient-to-tr from-cmyk-cyan to-cmyk-magenta shadow-md">
+                                <!-- GANTI URL DI BAWAH INI DENGAN FOTO RIFQI PRATAMA -->
+                                <img src="foto-rifqi.jpeg" alt="Rifqi Pratama" class="w-full h-full object-cover rounded-full border-2 border-cmyk-card bg-slate-800">
+                            </div>
+                        </div>
+
+                        <div class="text-center space-y-1">
+                            <h3 class="font-display font-bold text-xl text-white tracking-wide">RIFQI PRATAMA</h3>
+                            <p class="text-[11px] text-cmyk-magenta font-bold tracking-widest uppercase">Chief Executive Officer</p>
+                            <p class="text-[11px] text-slate-400 font-light">Basgar Printing Production Hub.</p>
+                        </div>
+                        <div class="border-t border-cmyk-border/60 pt-3 flex justify-between items-center text-xs text-slate-500">
+                            <span>Est. 2026</span>
+                            <span class="text-cmyk-yellow font-bold"><i class="fa-solid fa-circle text-[8px] animate-pulse mr-1"></i> Workshop Active</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION: ABOUT BASGAR PRINTING (COMPANY BRIEF) -->
+    <section id="company" class="py-24 border-t border-cmyk-border/30 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <span class="text-xs uppercase tracking-widest text-cmyk-cyan font-bold">ABOUT THE BUSINESS</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-white">Basgar Printing Hub</h2>
+                <p class="text-sm sm:text-base text-slate-400 leading-relaxed font-light">
+                    Basgar Printing adalah pusat produksi industri kreatif yang melayani kebutuhan percetakan retail maupun korporat. Kami fokus memberikan pelayanan dengan akurasi warna tinggi (CMYK standard), penggunaan material bermutu tinggi, serta durasi pengerjaan yang efisien demi kepuasan mitra bisnis kami.
+                </p>
+                <div class="grid grid-cols-2 gap-4 pt-2">
+                    <div class="p-4 bg-cmyk-card/60 border border-cmyk-border/50 rounded-xl">
+                        <div class="text-xl font-bold text-white mb-1">Premium Quality</div>
+                        <p class="text-xs text-slate-500">Bahan spanduk tebal, kertas art carton eksklusif, sablon kuat.</p>
+                    </div>
+                    <div class="p-4 bg-cmyk-card/60 border border-cmyk-border/50 rounded-xl">
+                        <div class="text-xl font-bold text-white mb-1">No Minimum</div>
+                        <p class="text-xs text-slate-500">Menerima pesanan kustom satuan hingga order skala besar.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Visual Grid Side -->
+            <div class="bg-cmyk-card border border-cmyk-border p-8 rounded-3xl space-y-6">
+                <h4 class="font-display font-bold text-lg text-white border-b border-cmyk-border/60 pb-3">Mengapa Memilih Kami?</h4>
+                <div class="space-y-4">
+                    <div class="flex gap-4 items-start">
+                        <div class="w-8 h-8 rounded-lg bg-cmyk-cyan/10 flex items-center justify-center text-cmyk-cyan shrink-0"><i class="fa-solid fa-check text-xs"></i></div>
+                        <div>
+                            <h5 class="text-sm font-bold text-white">Supervisi Langsung Oleh Owner</h5>
+                            <p class="text-xs text-slate-400 mt-0.5">Setiap proyek desain dan cetakan dipantau kualitasnya langsung oleh Rifqi Pratama.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-start">
+                        <div class="w-8 h-8 rounded-lg bg-cmyk-magenta/10 flex items-center justify-center text-cmyk-magenta shrink-0"><i class="fa-solid fa-check text-xs"></i></div>
+                        <div>
+                            <h5 class="text-sm font-bold text-white">Mesin Produksi Mutakhir</h5>
+                            <p class="text-xs text-slate-400 mt-0.5">Menggunakan mesin cetak digital dan plotter generasi terbaru untuk hasil tajam.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-start">
+                        <div class="w-8 h-8 rounded-lg bg-cmyk-yellow/10 flex items-center justify-center text-cmyk-yellow shrink-0"><i class="fa-solid fa-check text-xs"></i></div>
+                        <div>
+                            <h5 class="text-sm font-bold text-white">Skema Harga Grosir Otomatis</h5>
+                            <p class="text-xs text-slate-400 mt-0.5">Sistem manajemen harga transparan. Semakin banyak kuantitas, harga otomatis makin murah.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: LAYANAN CETAK (SERVICES CATALOG) -->
+    <section id="services" class="py-24 border-t border-cmyk-border/30 px-6 max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-xs uppercase tracking-widest text-cmyk-magenta font-bold">PRODUCTION CATALOG</span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2">Katalog Produksi Cetak</h2>
+            <p class="text-sm text-slate-400 mt-2">Daftar layanan utama yang dikelola langsung di workshop produksi Basgar Printing.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- 1. Banner & Poster -->
+            <div class="bg-cmyk-card border border-cmyk-border p-6 rounded-2xl transition-all duration-300 glow-cyan">
+                <div class="text-cmyk-cyan text-xl mb-4"><i class="fa-solid fa-scroll"></i></div>
+                <h3 class="font-display font-bold text-lg text-white mb-2">Cetak Banner & Poster</h3>
+                <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">Cetak spanduk/banner flexi outdoor tahan air serta poster premium tajam berskala besar.</p>
+            </div>
+            <!-- 2. Polaroid & Cetak Foto -->
+            <div class="bg-cmyk-card border border-cmyk-border p-6 rounded-2xl transition-all duration-300 glow-magenta">
+                <div class="text-cmyk-magenta text-xl mb-4"><i class="fa-solid fa-images"></i></div>
+                <h3 class="font-display font-bold text-lg text-white mb-2">Polaroid & Cetak Foto</h3>
+                <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">Cetak foto hiasan dinding estetik model polaroid instan maupun cetak foto resolusi tinggi.</p>
+            </div>
+            <!-- 3. Baju Custom -->
+            <div class="bg-cmyk-card border border-cmyk-border p-6 rounded-2xl transition-all duration-300 glow-yellow">
+                <div class="text-cmyk-yellow text-xl mb-4"><i class="fa-solid fa-shirt"></i></div>
+                <h3 class="font-display font-bold text-lg text-white mb-2">Baju & Kaos Custom</h3>
+                <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">Sablon kaos komunitas, merchandise, atau baju kustom satuan dengan metode DTF awet.</p>
+            </div>
+            <!-- 4. Packaging & MAP -->
+            <div class="bg-cmyk-card border border-cmyk-border p-6 rounded-2xl transition-all duration-300 glow-yellow">
+                <div class="text-cmyk-yellow text-xl mb-4"><i class="fa-solid fa-box-open"></i></div>
+                <h3 class="font-display font-bold text-lg text-white mb-2">MAP & Packaging Box</h3>
+                <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">Pembuatan kardus kemasan olshop kustom, box jajanan, serta Map rapi dokumen kantor.</p>
+            </div>
+            <!-- 5. Kalender & Yasin -->
+            <div class="bg-cmyk-card border border-cmyk-border p-6 rounded-2xl transition-all duration-300 glow-cyan">
+                <div class="text-cmyk-cyan text-xl mb-4"><i class="fa-solid fa-book-open"></i></div>
+                <h3 class="font-display font-bold text-lg text-white mb-2">Kalender & Buku Yasin</h3>
+                <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">Cetak buku Yasin hardcover tahlilan elegan, serta pesanan kalender meja/dinding tahunan.</p>
+            </div>
+            <!-- 6. Professional Graphic Design -->
+            <div class="bg-cmyk-card border border-cmyk-border p-6 rounded-2xl transition-all duration-300 glow-magenta">
+                <div class="text-cmyk-magenta text-xl mb-4"><i class="fa-solid fa-compass-drafting"></i></div>
+                <h3 class="font-display font-bold text-lg text-white mb-2">Creative Design Service</h3>
+                <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">Bantuan penataan layout desain grafis dari nol agar siap cetak tanpa khawatir pecah.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: VISUAL PORTFOLIO SHOWN GALLERY (TAMBAHAN GALERI FOTO PRODUK) -->
+    <section id="portfolio" class="py-24 border-t border-cmyk-border/30 px-6 max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-xs uppercase tracking-widest text-cmyk-cyan font-bold">VISUAL SHOWCASE</span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2">Galeri Hasil Cetak</h2>
+            <p class="text-sm text-slate-400 mt-2">Dokumentasi fisik riil produk yang diproduksi langsung oleh Basgar Printing.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+            <!-- Foto 1: Banner/Spanduk -->
+            <div class="bg-cmyk-card border border-cmyk-border rounded-2xl overflow-hidden group">
+                <div class="aspect-square w-full overflow-hidden bg-slate-800">
+                    <img src="https://images.unsplash.com/photo-1561070791-26c113006238?q=80&w=400&auto=format&fit=crop" alt="Cetak Banner Basgar" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 brightness-90">
+                </div>
+                <div class="p-4 border-t border-cmyk-border/50">
+                    <h4 class="font-bold text-white text-sm">Banner Promosi Toko</h4>
+                    <p class="text-xs text-slate-500 mt-1">Bahan Flexi 340gr High-Resolution</p>
+                </div>
+            </div>
+            <!-- Foto 2: Custom Apparel -->
+            <div class="bg-cmyk-card border border-cmyk-border rounded-2xl overflow-hidden group">
+                <div class="aspect-square w-full overflow-hidden bg-slate-800">
+                    <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=400&auto=format&fit=crop" alt="Custom Apparel Basgar" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 brightness-90">
+                </div>
+                <div class="p-4 border-t border-cmyk-border/50">
+                    <h4 class="font-bold text-white text-sm">Kaos Sablon Komunitas</h4>
+                    <p class="text-xs text-slate-500 mt-1">Cotton Combed 30s + DTF Print</p>
+                </div>
+            </div>
+            <!-- Foto 3: Packaging Box -->
+            <div class="bg-cmyk-card border border-cmyk-border rounded-2xl overflow-hidden group">
+                <div class="aspect-square w-full overflow-hidden bg-slate-800">
+                    <img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?q=80&w=400&auto=format&fit=crop" alt="Packaging Box Basgar" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 brightness-90">
+                </div>
+                <div class="p-4 border-t border-cmyk-border/50">
+                    <h4 class="font-bold text-white text-sm">Box Packaging Kraft</h4>
+                    <p class="text-xs text-slate-500 mt-1">Custom Sablon Kemasan E-Commerce</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: INTERACTIVE PRICING CALCULATOR (FIXED) -->
+    <section id="calculator" class="py-24 border-t border-cmyk-border/40 px-6 max-w-4xl mx-auto">
+        <div class="text-center mb-12">
+            <span class="text-xs uppercase tracking-widest text-cmyk-yellow font-bold">PRICING SIMULATION</span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2">Kalkulator Harga Instan Basgar</h2>
+            <p class="text-slate-400 mt-2 text-sm">Gunakan kalkulator di bawah untuk simulasi perhitungan estimasi anggaran cetak Anda.</p>
+        </div>
+
+        <div class="bg-cmyk-card border border-cmyk-border p-6 sm:p-8 rounded-3xl shadow-2xl grid md:grid-cols-2 gap-8">
+            <!-- Left inputs form -->
+            <div class="space-y-6">
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Jenis Layanan Cetak</label>
+                    <select id="calc-service" onchange="runCalculation()" class="w-full bg-cmyk-dark border border-cmyk-border rounded-xl px-4 py-3 text-white focus:outline-none focus:border-cmyk-cyan text-sm font-medium">
+                        <option value="banner" data-price="25000">Cetak Banner (per Meter²)</option>
+                        <option value="polaroid" data-price="1500">Cetak Polaroid (per Pcs)</option>
+                        <option value="kalender" data-price="35000">Kalender Meja Custom (per Pcs)</option>
+                        <option value="baju" data-price="85000">Kaos Custom DTF (per Pcs)</option>
+                        <option value="packaging" data-price="8000">Box Packaging Custom (per Pcs)</option>
+                        <option value="map" data-price="12000">MAP Folder Kantor (per Pcs)</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Jumlah Kuantitas (Qty)</label>
+                    <div class="flex items-center">
+                        <button type="button" onclick="changeQty(-1)" class="bg-slate-800 hover:bg-slate-700 border border-cmyk-border px-4 py-3 rounded-l-xl text-white font-bold select-none">-</button>
+                        <input type="number" id="calc-qty" value="10" min="1" oninput="runCalculation()" class="w-full bg-cmyk-dark text-center border-y border-cmyk-border py-3 text-white focus:outline-none text-sm font-semibold" />
+                        <button type="button" onclick="changeQty(1)" class="bg-slate-800 hover:bg-slate-700 border border-cmyk-border px-4 py-3 rounded-r-xl text-white font-bold select-none">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right side interactive output -->
+            <div class="flex flex-col justify-between p-6 bg-cmyk-dark/50 border border-cmyk-border/60 rounded-2xl">
+                <div class="text-center md:text-left">
+                    <p class="text-xs uppercase tracking-widest text-slate-400">Total Estimasi Harga</p>
+                    <div class="text-3xl sm:text-4xl font-display font-extrabold text-gradient-cmyk my-3" id="display-total">
+                        Rp 0
+                    </div>
+                    <p class="text-xs text-slate-400 font-medium" id="display-breakdown">-</p>
+                </div>
+
+                <div class="mt-6">
+                    <button onclick="checkoutToWhatsApp()" class="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-cmyk-cyan to-blue-500 hover:brightness-110 text-cmyk-dark font-extrabold py-4 rounded-xl transition-all text-sm shadow-md shadow-cmyk-cyan/10">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Ajukan Spesifikasi Order Ke Owner
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer class="border-t border-cmyk-border/40 py-12 px-6 mt-12 bg-cmyk-dark">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-6 text-center sm:text-left">
+            <div>
+                <p class="font-display font-bold text-white tracking-wider text-base">BASGAR PRINTING HUB</p>
+                <p class="text-xs text-slate-500 mt-1">Managed directly by Founder & Owner Rifqi Pratama.</p>
+            </div>
+            <p class="text-xs text-slate-600">&copy; 2026 Basgar Printing Hub. Made with high precision.</p>
+        </div>
+    </footer>
+
+    <!-- LOGIC SYSTEM & BUG FIX JAVASCRIPT -->
+    <script>
+        // Quantity Controls Logic
+        function changeQty(val) {
+            const qtyInput = document.getElementById('calc-qty');
+            let current = parseInt(qtyInput.value) || 0;
+            current += val;
+            if (current < 1) current = 1;
+            qtyInput.value = current;
+            runCalculation();
+        }
+
+        // Calculation Processor with Automatic Bulk Discount
+        function runCalculation() {
+            const selectEl = document.getElementById('calc-service');
+            const qtyInput = document.getElementById('calc-qty');
+            const totalDisplay = document.getElementById('display-total');
+            const breakdownDisplay = document.getElementById('display-breakdown');
+
+            let qty = Math.floor(parseInt(qtyInput.value) || 1);
+            if (qty < 1) {
+                qty = 1;
+                qtyInput.value = 1;
+            }
+
+            const activeOption = selectEl.options[selectEl.selectedIndex];
+            const basePrice = parseInt(activeOption.getAttribute('data-price')) || 0;
+
+            // Volume-based tier discounts logic
+            let discount = 1.0;
+            if (qty >= 100) discount = 0.85; // 15% discount
+            else if (qty >= 50) discount = 0.90; // 10% discount
+
+            const finalPricePerUnit = Math.round(basePrice * discount);
+            const finalTotal = finalPricePerUnit * qty;
+
+            // Formatting price text to Rupiah currency
+            const formattedTotal = new Intl.NumberFormat('id-ID', {
+                style: 'currency', currency: 'IDR', maximumFractionDigits: 0
+            }).format(finalTotal);
+
+            const formattedUnit = new Intl.NumberFormat('id-ID', {
+                style: 'currency', currency: 'IDR', maximumFractionDigits: 0
+            }).format(finalPricePerUnit);
+
+            let unitLabel = selectEl.value === 'banner' ? 'Meter²' : 'Pcs';
+
+            totalDisplay.innerText = formattedTotal;
+            breakdownDisplay.innerText = `${qty} ${unitLabel} x ${formattedUnit} ${discount < 1 ? '(Potongan Grosir Terpasang!)' : ''}`;
+        }
+
+        // Redirecting dynamic parameters safely to WhatsApp API
+        function checkoutToWhatsApp() {
+            const selectEl = document.getElementById('calc-service');
+            const qtyInput = document.getElementById('calc-qty');
+            const activeOption = selectEl.options[selectEl.selectedIndex];
+            const totalText = document.getElementById('display-total').innerText;
+            
+            // Refined corporate message layout (BUG FIX NOMOR REKENING/KONTAK KE +62 896-3742-2347)
+            const message = `Halo Mas Rifqi Pratama (Owner Basgar Printing),\n\nSaya berkunjung ke website portofolio Anda dan ingin mengajukan pesanan/pertanyaan produksi untuk spesifikasi cetak berikut:\n\n- Kategori Cetak: ${activeOption.text}\n- Jumlah Kuantitas: ${qtyInput.value}\n- Estimasi Total Biaya: ${totalText}\n\nMohon info mengenai ketersediaan jadwal mesin produksi serta format pengiriman file desainnya ya mas. Terima kasih!`;
+            
+            window.open(`https://wa.me/6289637422347?text=${encodeURIComponent(message)}`, '_blank');
+        }
+
+        // Autoload runner
+        window.onload = function() {
+            runCalculation();
+        }
+    </script>
+</body>
+</html>
